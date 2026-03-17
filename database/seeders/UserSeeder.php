@@ -24,7 +24,7 @@ class UserSeeder extends Seeder
                 'phone'=>'+2011545454',
                 'email'=>'canGrow@gmail.com',
                 'type'=>'admin',
-                'password'=>Hash::make('123456')
+                'password'=>Hash::make('12345678')
             ],
 
         ]);
